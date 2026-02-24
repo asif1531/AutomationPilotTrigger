@@ -1,0 +1,6 @@
+ID,name,state,resourceGroup,createdAt,createdBy,modifiedAt,modifiedBy
+550e8400-e29b-41d4-a716-446655440000,SalesOrderCapm-srv,STARTED,dev
+550e8400-e29b-41d4-a716-446655440001,userDetails-srv,STARTED,dev
+550e8400-e29b-41d4-a716-446655440002,inventory-management-ui,STARTED,ICFR
+550e8400-e29b-41d4-a716-446655440003,catalog-db-deployer,STARTED,ICFR
+550e8400-e29b-41d4-a716-446655440004,payment-gateway-srv,STOPPED,Sandbox

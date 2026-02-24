@@ -1,0 +1,9 @@
+### Post
+
+POST http://localhost:4004/automation/triggerMassStop
+
+### Trigger Mass Stop Action
+POST http://localhost:4004/odata/v4/automation/triggerMassStop
+Content-Type: application/json
+
+{}
